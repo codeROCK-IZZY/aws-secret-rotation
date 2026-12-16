@@ -1,0 +1,58 @@
+{
+  "fleet": {
+    "instances": 30,
+    "logins_per_minute": 2.0,
+    "lambda_s": 4.0,
+    "crash_p": 0.02,
+    "fix_minutes": 120.0,
+    "horizon_minutes": 180.0
+  },
+  "trials": 1000,
+  "results": [
+    {
+      "config": "single user, cache 60 min",
+      "rotations_with_failures": 1.0,
+      "failed_logins_per_rotation_mean": 1937.587,
+      "failed_logins_per_rotation_p99": 9246.999999999996,
+      "failed_logins_in_crashed_rotations_mean": 6472.642857142857,
+      "crashed_rotations": 28,
+      "logins": 10800039
+    },
+    {
+      "config": "single user, cache 5 min",
+      "rotations_with_failures": 1.0,
+      "failed_logins_per_rotation_mean": 287.583,
+      "failed_logins_per_rotation_p99": 7197.4299999999985,
+      "failed_logins_in_crashed_rotations_mean": 7051.85,
+      "crashed_rotations": 20,
+      "logins": 10794504
+    },
+    {
+      "config": "single user, cache 60 min + refresh on auth failure",
+      "rotations_with_failures": 0.982,
+      "failed_logins_per_rotation_mean": 174.961,
+      "failed_logins_per_rotation_p99": 10140.67,
+      "failed_logins_in_crashed_rotations_mean": 6337.0,
+      "crashed_rotations": 27,
+      "logins": 10800284
+    },
+    {
+      "config": "alternating users, cache 60 min",
+      "rotations_with_failures": 0.0,
+      "failed_logins_per_rotation_mean": 0.0,
+      "failed_logins_per_rotation_p99": 0.0,
+      "failed_logins_in_crashed_rotations_mean": 0.0,
+      "crashed_rotations": 24,
+      "logins": 10802031
+    },
+    {
+      "config": "alternating users, cache 60 min + refresh on auth failure",
+      "rotations_with_failures": 0.0,
+      "failed_logins_per_rotation_mean": 0.0,
+      "failed_logins_per_rotation_p99": 0.0,
+      "failed_logins_in_crashed_rotations_mean": 0.0,
+      "crashed_rotations": 16,
+      "logins": 10800130
+    }
+  ]
+}
